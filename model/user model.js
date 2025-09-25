@@ -1,14 +1,14 @@
 const db = require('../db');
 const UserModel = {
   create: (user, callback) => {
-    const sql = `INSERT INTO users (image, name, employee_id, department, destination, type, status, project) 
+    const sql = `INSERT INTO users (image, name, employee_id, department, designation, type, status, project) 
                  VALUES (?, ?, ?, ?, ?, ?, ?, ?)`;
     db.query(sql, [
-      user.image,
+      user.image_url,
       user.name,
       user.employee_id,
       user.department,
-      user.destination,
+      user.designation,
       user.type,
       user.status,
       user.project
